@@ -8,7 +8,7 @@
 
 <picture><img src="assets/disciplines-knight-2.png" alt="Disciplines of the Knight: Blade, Block, Heavy Armor, Armorer, Athletics, Restoration" title="Disciplines of the Knight" width="100%"></picture>
 
-<picture><img src="assets/quest-log.png" alt="Quest log: Shotivo, Platko, Marketing Agent, Moonshine, OpenSpline, Epic Free Claimer" title="Quest log — recent work" width="100%"></picture>
+<picture><img src="assets/quest-log-2.png" alt="Quest log: Shotivo, Platko, Marketing Agent, Moonshine, OpenSpline, Epic Free Claimer" title="Quest log — recent work" width="100%"></picture>
 
 <picture><img src="assets/divider-anim.gif" width="100%"></picture>
 
@@ -23,9 +23,9 @@
 <br>
 
 <div align="center">
+  <picture><img src="assets/relic-chest-backup.png" width="210" alt="Chest Backup — Flask backup management system" title="Chest Backup — Flask backup management system"></picture>&nbsp;&nbsp;&nbsp;&nbsp;
   <picture><img src="assets/relic-moonshine.png" width="210" alt="Moonshine — Rust streaming server" title="Moonshine — Rust streaming server"></picture>&nbsp;&nbsp;&nbsp;&nbsp;
-  <picture><img src="assets/relic-openspline.png" width="210" alt="OpenSpline — Python realtime avatars" title="OpenSpline — Python realtime avatars"></picture>&nbsp;&nbsp;&nbsp;&nbsp;
-  <picture><img src="assets/relic-epic-free-claimer.png" width="210" alt="Epic Free Claimer — game automation, private" title="Epic Free Claimer — game automation (private)"></picture>
+  <picture><img src="assets/relic-openspline.png" width="210" alt="OpenSpline — Python realtime avatars" title="OpenSpline — Python realtime avatars"></picture>
 </div>
 
 <picture><img src="assets/deeds.gif" alt="Deeds recorded: level XI, XI years, 1.9K XP, XXVII relics, VI allies" title="Deeds recorded" width="100%"></picture>
