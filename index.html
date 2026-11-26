@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Branko Simić — Knight of the Full Stack</title>
+<meta name="description" content="The interactive hall of Branko Simić, Knight of the Full Stack — AI and software development at Valens.">
+<meta property="og:title" content="Branko Simić — Knight of the Full Stack">
+<meta property="og:description" content="An Oblivion-inspired character sheet, forged at Valens.">
+<meta property="og:image" content="assets/hero-knight-simic.gif">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;800&family=EB+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --gold:#e8c15a; --gold-hi:#f7e6b0; --gold-dim:#b8924a;
+    --ink:#efe4cf; --muted:#b9a98c; --bg:#080605; --panel:#0e0b08;
+    --glow:0 0 34px rgba(232,193,90,.22);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; color:var(--ink); background:var(--bg);
+    font-family:"EB Garamond",Georgia,serif; font-size:18px; line-height:1.55;
+    background-image:
+      radial-gradient(1100px 700px at 72% 4%, rgba(110,48,26,.22), transparent 62%),
+      radial-gradient(900px 760px at 14% 46%, rgba(38,74,62,.16), transparent 62%),
+      radial-gradient(1000px 900px at 80% 94%, rgba(90,36,20,.16), transparent 66%);
+    background-attachment:fixed;
+  }
+  body::after{
+    content:""; position:fixed; inset:0; pointer-events:none; z-index:0; opacity:.5;
+    background-image:repeating-linear-gradient(0deg, rgba(255,255,255,.012) 0 1px, transparent 1px 3px);
+  }
+  a{color:var(--gold); text-decoration:none}
+  img{display:block; max-width:100%}
+  .wrap{width:min(1120px, calc(100% - 40px)); margin:0 auto; position:relative; z-index:1}
+
+  header.top{
+    position:sticky; top:0; z-index:20;
+    background:rgba(8,6,5,.78); backdrop-filter:blur(10px);
+    border-bottom:1px solid rgba(232,193,90,.18);
+  }
+  .bar{display:flex; align-items:center; justify-content:space-between; gap:18px; padding:12px 0}
+  .brand{font-family:Cinzel,serif; font-weight:800; letter-spacing:.16em; color:var(--ink); font-size:clamp(15px,2.2vw,20px)}
+  .brand span{display:block; font-family:"EB Garamond",serif; font-weight:400; letter-spacing:.22em;
+    text-transform:uppercase; font-size:10px; color:var(--gold-dim); margin-top:3px}
+  nav{display:flex; flex-wrap:wrap; gap:4px 18px; justify-content:flex-end}
+  nav a{
+    font-family:Cinzel,serif; font-size:11px; letter-spacing:.2em; text-transform:uppercase;
+    color:var(--muted); padding:6px 0; transition:color .25s, text-shadow .25s;
+  }
+  nav a:hover,nav a:focus-visible{color:var(--gold-hi); text-shadow:0 0 14px rgba(232,193,90,.55)}
+
+  main{padding:26px 0 90px}
+  .hero{position:relative; margin-top:4px; transition:box-shadow .5s, filter .5s}
+  .hero img{width:100%; height:auto}
+  .hero:hover{filter:brightness(1.03); box-shadow:var(--glow)}
+  .intro{max-width:760px; margin:22px auto 8px; text-align:center; font-style:italic;
+    color:var(--muted); font-size:clamp(16px,2vw,21px)}
+  .intro .em{color:var(--gold); font-style:normal}
+  .divider{width:100%; height:auto; margin:12px 0 4px; opacity:.95}
+
+  .panel{margin:16px 0; position:relative; transition:transform .5s cubic-bezier(.2,.8,.2,1), box-shadow .5s, filter .5s; display:block}
+  .panel img{width:100%; height:auto}
+  .panel:hover,.panel:focus-visible{transform:translateY(-4px); filter:brightness(1.04); box-shadow:var(--glow)}
+  .panel:hover img{filter:saturate(1.03)}
+  .valens{cursor:pointer}
+
+  .section-head{margin:12px 0 4px}
+  .hint{text-align:center; color:var(--gold-dim); font-size:15px; letter-spacing:.06em; margin:6px 0 18px}
+  .hint::before{content:""; display:inline-block; width:7px; height:7px; border-radius:50%;
+    background:var(--gold); margin-right:9px; box-shadow:0 0 12px var(--gold); animation:pulse 2.4s ease-in-out infinite}
+  @keyframes pulse{0%,100%{opacity:.35; transform:scale(.8)}50%{opacity:1; transform:scale(1.15)}}
+
+  .grid{display:grid; grid-template-columns:repeat(3,1fr); gap:26px; margin:26px 0 6px}
+  .tile{
+    position:relative; display:block; overflow:hidden; background:var(--panel);
+    border:1px solid rgba(232,193,90,.2); border-radius:2px;
+    transition:transform .45s cubic-bezier(.2,.8,.2,1), box-shadow .45s, border-color .45s, filter .45s;
+    isolation:isolate;
+  }
+  .tile img{width:100%; height:auto; transition:transform .7s cubic-bezier(.2,.8,.2,1), filter .7s}
+  .tile::after{
+    content:""; position:absolute; inset:-20%; pointer-events:none; z-index:2;
+    background:linear-gradient(115deg, transparent 38%, rgba(255,242,206,.22) 50%, transparent 62%);
+    transform:translateX(-130%) rotate(0.001deg); transition:transform .85s ease;
+  }
+  .tile:hover,.tile:focus-visible{
+    transform:translateY(-9px); border-color:rgba(232,193,90,.7); filter:brightness(1.07);
+    box-shadow:0 26px 60px rgba(0,0,0,.8), 0 0 0 1px rgba(232,193,90,.35), 0 0 46px rgba(232,193,90,.22);
+    outline:none;
+  }
+  .tile:hover img,.tile:focus-visible img{transform:scale(1.035)}
+  .tile:hover::after,.tile:focus-visible::after{transform:translateX(130%)}
+  .tile.static{cursor:default}
+  .tile .tag{
+    position:absolute; left:12px; bottom:10px; z-index:3; font-family:Cinzel,serif;
+    font-size:9px; letter-spacing:.18em; text-transform:uppercase;
+    color:rgba(240,226,196,.55); background:rgba(8,6,5,.72); padding:4px 8px;
+    border:1px solid rgba(232,193,90,.28); opacity:0; transform:translateY(6px);
+    transition:opacity .35s, transform .35s;
+  }
+  .tile:hover .tag,.tile:focus-visible .tag{opacity:1; transform:none}
+
+  footer{border-top:1px solid rgba(232,193,90,.18); padding:30px 0 10px; margin-top:40px;
+    text-align:center; color:var(--muted); font-size:15px}
+  footer .links{display:flex; gap:22px; justify-content:center; flex-wrap:wrap; margin:12px 0}
+  footer a{font-family:Cinzel,serif; font-size:11px; letter-spacing:.2em; text-transform:uppercase;
+    color:var(--muted); transition:color .25s, text-shadow .25s}
+  footer a:hover,footer a:focus-visible{color:var(--gold-hi); text-shadow:0 0 14px rgba(232,193,90,.55)}
+  .footer-mark{font-family:Cinzel,serif; letter-spacing:.24em; color:var(--gold-dim); font-size:10px; text-transform:uppercase}
+
+  .reveal{opacity:0; transform:translateY(18px); transition:opacity .8s ease, transform .8s ease}
+  .reveal.in{opacity:1; transform:none}
+
+  .sr-only{position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0 0 0 0); border:0}
+
+  @media (max-width:900px){
+    .grid{grid-template-columns:repeat(2,1fr); gap:20px}
+    .bar{flex-direction:column; align-items:flex-start; gap:8px; padding:10px 0}
+    nav{justify-content:flex-start}
+  }
+  @media (max-width:560px){
+    .grid{grid-template-columns:1fr}
+    body{font-size:17px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none !important; transition:none !important}
+    .reveal{opacity:1; transform:none}
+  }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="#top">Branko Simić <span>Knight of the Full Stack</span></a>
+    <nav>
+      <a href="#knight">The Knight</a>
+      <a href="#disciplines">Disciplines</a>
+      <a href="#quests">Quest Log</a>
+      <a href="#workbench">Workbench</a>
+      <a href="#deeds">Deeds</a>
+      <a href="#valens">Valens</a>
+      <a href="https://github.com/brankosimic" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top" class="wrap">
+  <section class="hero reveal">
+    <img src="assets/hero-knight-simic.gif" alt="Branko Simić — Knight of the Full Stack">
+    <p class="intro"><span class="em">Knight of the Full Stack</span> · forging products at Valens · keeping a self-hosted realm alive after dark.</p>
+    <img class="divider" src="assets/divider-anim.gif" alt="">
+  </section>
+
+  <section id="knight" class="reveal">
+    <h2 class="sr-only">Character sheet</h2>
+    <figure class="panel"><img src="assets/character-knight-simic.png" alt="Character sheet: Branko Simić, Knight of the Full Stack"></figure>
+  </section>
+
+  <section id="disciplines" class="reveal">
+    <h2 class="sr-only">Disciplines of the Knight</h2>
+    <figure class="panel"><img src="assets/disciplines-knight-2.png" alt="Blade, Block, Heavy Armor, Armorer, Athletics, Restoration"></figure>
+  </section>
+
+  <section id="quests" class="reveal">
+    <h2 class="sr-only">Quest log</h2>
+    <figure class="panel"><img src="assets/quest-log-2.png" alt="Quest log: Shotivo, Platko, Marketing Agent, Moonshine, OpenSpline, Epic Free Claimer"></figure>
+  </section>
+
+  <img class="divider reveal" src="assets/divider-anim.gif" alt="">
+
+  <section id="workbench" class="reveal">
+    <h2 class="sr-only">The Workbench</h2>
+    <img class="section-head" src="assets/workbench-header.png" alt="The Workbench">
+    <p class="hint">Hover a relic to inspect it — public relics open their repository</p>
+    <div class="grid">
+      <div class="tile static" tabindex="0" title="Shotivo — private guild contract">
+        <img src="assets/relic-shotivo.png" alt="Shotivo — native screenshot suite, private">
+        <span class="tag">Guild contract</span>
+      </div>
+      <div class="tile static" tabindex="0" title="Platko — private guild contract">
+        <img src="assets/relic-platko.png" alt="Platko — automated payments, private">
+        <span class="tag">Guild contract</span>
+      </div>
+      <div class="tile static" tabindex="0" title="Marketing Agent — private guild contract">
+        <img src="assets/relic-marketing-agent.png" alt="Marketing Agent — autonomous publishing, private">
+        <span class="tag">Guild contract</span>
+      </div>
+      <a class="tile" href="https://github.com/valens-dev/chest-backup" target="_blank" rel="noopener" title="Open the Chest Backup repository">
+        <img src="assets/relic-chest-backup.png" alt="Chest Backup — Flask backup management system">
+        <span class="tag">Open repository</span>
+      </a>
+      <a class="tile" href="https://github.com/brankosimic/moonshine" target="_blank" rel="noopener" title="Open the Moonshine repository">
+        <img src="assets/relic-moonshine.png" alt="Moonshine — Rust streaming server">
+        <span class="tag">Open repository</span>
+      </a>
+      <a class="tile" href="https://github.com/brankosimic/openspline" target="_blank" rel="noopener" title="Open the OpenSpline repository">
+        <img src="assets/relic-openspline.png" alt="OpenSpline — Python realtime avatars">
+        <span class="tag">Open repository</span>
+      </a>
+    </div>
+  </section>
+
+  <section id="deeds" class="reveal">
+    <h2 class="sr-only">Deeds recorded</h2>
+    <img class="panel" src="assets/deeds.gif" alt="Deeds recorded: level XI, XI years, 1.9K XP, XXVII relics, VI allies">
+  </section>
+
+  <a id="valens" class="panel valens reveal" href="https://valens.dev" target="_blank" rel="noopener" title="Visit Valens.dev">
+    <img src="assets/valens-knight.png" alt="The Guild Hall — Valens.dev, AI and software development in Sarajevo since 2019">
+    <h2 class="sr-only">Valens.dev</h2>
+  </a>
+
+  <footer class="reveal">
+    <div class="footer-mark">Forged in Sarajevo · A Valens guild production · MMXXVI</div>
+    <div class="links">
+      <a href="https://valens.dev" target="_blank" rel="noopener">Valens.dev</a>
+      <a href="https://github.com/brankosimic" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://github.com/brankosimic?tab=repositories" target="_blank" rel="noopener">Repositories</a>
+      <a href="#top">Back to top</a>
+    </div>
+  </footer>
+</main>
+
+<script>
+  const io = new IntersectionObserver((entries) => {
+    for (const e of entries) {
+      if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+    }
+  }, { threshold: .08 });
+  document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
+  setTimeout(() => document.querySelectorAll('.reveal').forEach((el) => el.classList.add('in')), 900);
+</script>
+</body>
+</html>
