@@ -1,10 +1,10 @@
-<p align="center"><picture><img src="assets/hero-knight.gif" alt="Branko Simic — Knight of the Full Stack" title="Branko Simic — Knight of the Full Stack" width="100%"></picture></p>
+<p align="center"><picture><img src="assets/hero-knight-simic.gif" alt="Branko Simić — Knight of the Full Stack" title="Branko Simić — Knight of the Full Stack" width="100%"></picture></p>
 
 <p align="center"><i>Knight of the Full Stack · forging products at Valens · keeping a self-hosted realm alive after dark.</i></p>
 
 <picture><img src="assets/divider-anim.gif" width="100%"></picture>
 
-<picture><img src="assets/character-knight.png" alt="Character sheet: Branko Simic, Knight of the Full Stack, with health, magicka, fatigue, attributes and the Warrior birthsign" title="Character sheet — Branko Simic" width="100%"></picture>
+<picture><img src="assets/character-knight-simic.png" alt="Character sheet: Branko Simić, Knight of the Full Stack, with health, magicka, fatigue, attributes and the Warrior birthsign" title="Character sheet — Branko Simić" width="100%"></picture>
 
 <picture><img src="assets/disciplines-knight-2.png" alt="Disciplines of the Knight: Blade, Block, Heavy Armor, Armorer, Athletics, Restoration" title="Disciplines of the Knight" width="100%"></picture>
 
