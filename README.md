@@ -4,11 +4,11 @@
 
 <picture><img src="assets/divider.png" width="100%"></picture>
 
-<picture><img src="assets/character.png" alt="Character sheet: Branko Simic, Archmage of the Full Stack, with health, magicka, fatigue and attributes" width="100%"></picture>
+<picture><img src="assets/character-sheet.png" alt="Character sheet: Branko Simic, Archmage of the Full Stack, with health, magicka, fatigue and attributes" width="100%"></picture>
 
-<picture><img src="assets/skills.png" alt="Disciplines of the Archmage: Destruction, Mysticism, Conjuration, Restoration, Alteration, Illusion" width="100%"></picture>
+<picture><img src="assets/disciplines.png" alt="Disciplines of the Archmage: Destruction, Mysticism, Conjuration, Restoration, Alteration, Illusion" width="100%"></picture>
 
-<picture><img src="assets/quests.png" alt="Quest log: Shotivo, Platko, Marketing Agent, Moonshine, OpenSpline, Epic Free Claimer" width="100%"></picture>
+<picture><img src="assets/quest-log.png" alt="Quest log: Shotivo, Platko, Marketing Agent, Moonshine, OpenSpline, Epic Free Claimer" width="100%"></picture>
 
 <picture><img src="assets/divider.png" width="100%"></picture>
 
