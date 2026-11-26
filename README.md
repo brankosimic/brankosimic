@@ -23,8 +23,8 @@
 <br>
 
 <div align="center">
-  <a href="https://github.com/brankosimic/moonshine"><img src="assets/relic-moonshine.png" width="210" alt="Moonshine — Rust streaming server"></a>&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/brankosimic/openspline"><img src="assets/relic-openspline.png" width="210" alt="OpenSpline — Python realtime avatars"></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <picture><img src="assets/relic-moonshine.png" width="210" alt="Moonshine — Rust streaming server"></picture>&nbsp;&nbsp;&nbsp;&nbsp;
+  <picture><img src="assets/relic-openspline.png" width="210" alt="OpenSpline — Python realtime avatars"></picture>&nbsp;&nbsp;&nbsp;&nbsp;
   <picture><img src="assets/relic-epic-free-claimer.png" width="210" alt="Epic Free Claimer — game automation, private"></picture>
 </div>
 
