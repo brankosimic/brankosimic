@@ -4,7 +4,7 @@
 
 <picture><img src="assets/divider.png" width="100%"></picture>
 
-<picture><img src="assets/character-sheet.png" alt="Character sheet: Branko Simic, Archmage of the Full Stack, with health, magicka, fatigue and attributes" width="100%"></picture>
+<picture><img src="assets/character-orb.png" alt="Character sheet: Branko Simic, Archmage of the Full Stack, with health, magicka, fatigue and attributes" width="100%"></picture>
 
 <picture><img src="assets/disciplines.png" alt="Disciplines of the Archmage: Destruction, Mysticism, Conjuration, Restoration, Alteration, Illusion" width="100%"></picture>
 
