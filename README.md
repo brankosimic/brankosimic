@@ -1,38 +1,38 @@
-<p align="center"><picture><img src="assets/hero.gif" alt="Branko Simic — Archmage of the Full Stack" width="100%"></picture></p>
+<p align="center"><picture><img src="assets/hero-knight.gif" alt="Branko Simic — Knight of the Full Stack" title="Branko Simic — Knight of the Full Stack" width="100%"></picture></p>
 
-<p align="center"><i>Archmage of the Full Stack · forging products at Valens · keeping a self-hosted realm alive after dark.</i></p>
+<p align="center"><i>Knight of the Full Stack · forging products at Valens · keeping a self-hosted realm alive after dark.</i></p>
 
-<picture><img src="assets/divider.png" width="100%"></picture>
+<picture><img src="assets/divider.gif" width="100%"></picture>
 
-<picture><img src="assets/character-orb.png" alt="Character sheet: Branko Simic, Archmage of the Full Stack, with health, magicka, fatigue and attributes" width="100%"></picture>
+<picture><img src="assets/character-knight.png" alt="Character sheet: Branko Simic, Knight of the Full Stack, with health, magicka, fatigue, attributes and the Warrior birthsign" title="Character sheet — Branko Simic" width="100%"></picture>
 
-<picture><img src="assets/disciplines.png" alt="Disciplines of the Archmage: Destruction, Mysticism, Conjuration, Restoration, Alteration, Illusion" width="100%"></picture>
+<picture><img src="assets/disciplines-knight.png" alt="Disciplines of the Knight: Blade, Block, Heavy Armor, Armorer, Athletics, Restoration" title="Disciplines of the Knight" width="100%"></picture>
 
-<picture><img src="assets/quest-log.png" alt="Quest log: Shotivo, Platko, Marketing Agent, Moonshine, OpenSpline, Epic Free Claimer" width="100%"></picture>
+<picture><img src="assets/quest-log.png" alt="Quest log: Shotivo, Platko, Marketing Agent, Moonshine, OpenSpline, Epic Free Claimer" title="Quest log — recent work" width="100%"></picture>
 
-<picture><img src="assets/divider.png" width="100%"></picture>
+<picture><img src="assets/divider.gif" width="100%"></picture>
 
-<picture><img src="assets/workbench-header.png" alt="The Workbench" width="100%"></picture>
+<picture><img src="assets/workbench-header.png" alt="The Workbench" title="The Workbench" width="100%"></picture>
 
 <div align="center">
-  <picture><img src="assets/relic-shotivo.png" width="210" alt="Shotivo — native screenshot suite, private"></picture>&nbsp;&nbsp;&nbsp;&nbsp;
-  <picture><img src="assets/relic-platko.png" width="210" alt="Platko — automated payments, private"></picture>&nbsp;&nbsp;&nbsp;&nbsp;
-  <picture><img src="assets/relic-marketing-agent.png" width="210" alt="Marketing Agent — autonomous publishing, private"></picture>
+  <picture><img src="assets/relic-shotivo.png" width="210" alt="Shotivo — native screenshot suite, private" title="Shotivo — native screenshot suite (private)"></picture>&nbsp;&nbsp;&nbsp;&nbsp;
+  <picture><img src="assets/relic-platko.png" width="210" alt="Platko — automated payments, private" title="Platko — automated payments (private)"></picture>&nbsp;&nbsp;&nbsp;&nbsp;
+  <picture><img src="assets/relic-marketing-agent.png" width="210" alt="Marketing Agent — autonomous publishing, private" title="Marketing Agent — autonomous publishing (private)"></picture>
 </div>
 
 <br>
 
 <div align="center">
-  <picture><img src="assets/relic-moonshine.png" width="210" alt="Moonshine — Rust streaming server"></picture>&nbsp;&nbsp;&nbsp;&nbsp;
-  <picture><img src="assets/relic-openspline.png" width="210" alt="OpenSpline — Python realtime avatars"></picture>&nbsp;&nbsp;&nbsp;&nbsp;
-  <picture><img src="assets/relic-epic-free-claimer.png" width="210" alt="Epic Free Claimer — game automation, private"></picture>
+  <picture><img src="assets/relic-moonshine.png" width="210" alt="Moonshine — Rust streaming server" title="Moonshine — Rust streaming server"></picture>&nbsp;&nbsp;&nbsp;&nbsp;
+  <picture><img src="assets/relic-openspline.png" width="210" alt="OpenSpline — Python realtime avatars" title="OpenSpline — Python realtime avatars"></picture>&nbsp;&nbsp;&nbsp;&nbsp;
+  <picture><img src="assets/relic-epic-free-claimer.png" width="210" alt="Epic Free Claimer — game automation, private" title="Epic Free Claimer — game automation (private)"></picture>
 </div>
 
-<picture><img src="assets/achievements.png" alt="Deeds recorded: level XI, XI years in the guild, 1.9K experience, XXVII relics, VI allies" width="100%"></picture>
+<picture><img src="assets/deeds.gif" alt="Deeds recorded: level XI, XI years, 1.9K XP, XXVII relics, VI allies" title="Deeds recorded" width="100%"></picture>
 
-<picture><img src="assets/divider.png" width="100%"></picture>
+<picture><img src="assets/divider.gif" width="100%"></picture>
 
-<picture><img src="assets/valens.png" alt="The Guild Hall — Valens.dev, AI and software development in Sarajevo since 2019" width="100%"></picture>
+<picture><img src="assets/valens-knight.png" alt="The Guild Hall — Valens.dev, AI and software development in Sarajevo since 2019" title="Valens.dev — the guild behind the knight" width="100%"></picture>
 
 <p align="center">
   <a href="https://valens.dev"><b>VALENS.DEV</b></a> &nbsp;·&nbsp;
