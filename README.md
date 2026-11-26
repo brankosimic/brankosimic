@@ -6,7 +6,7 @@
 
 <picture><img src="assets/character-knight.png" alt="Character sheet: Branko Simic, Knight of the Full Stack, with health, magicka, fatigue, attributes and the Warrior birthsign" title="Character sheet — Branko Simic" width="100%"></picture>
 
-<picture><img src="assets/disciplines-knight.png" alt="Disciplines of the Knight: Blade, Block, Heavy Armor, Armorer, Athletics, Restoration" title="Disciplines of the Knight" width="100%"></picture>
+<picture><img src="assets/disciplines-knight-2.png" alt="Disciplines of the Knight: Blade, Block, Heavy Armor, Armorer, Athletics, Restoration" title="Disciplines of the Knight" width="100%"></picture>
 
 <picture><img src="assets/quest-log.png" alt="Quest log: Shotivo, Platko, Marketing Agent, Moonshine, OpenSpline, Epic Free Claimer" title="Quest log — recent work" width="100%"></picture>
 
