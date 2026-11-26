@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/banner.gif" alt="Branko Simic — Level 11 Archmage of the Full Stack" width="100%" />
+  <img src="assets/banner.gif?v=2" alt="Branko Simic — Level 11 Archmage of the Full Stack" width="100%" />
 </div>
 
 <br/>
