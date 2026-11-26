@@ -2,7 +2,7 @@
 
 <p align="center"><i>Knight of the Full Stack · forging products at Valens · keeping a self-hosted realm alive after dark.</i></p>
 
-<picture><img src="assets/divider.gif" width="100%"></picture>
+<picture><img src="assets/divider-anim.gif" width="100%"></picture>
 
 <picture><img src="assets/character-knight.png" alt="Character sheet: Branko Simic, Knight of the Full Stack, with health, magicka, fatigue, attributes and the Warrior birthsign" title="Character sheet — Branko Simic" width="100%"></picture>
 
@@ -10,7 +10,7 @@
 
 <picture><img src="assets/quest-log.png" alt="Quest log: Shotivo, Platko, Marketing Agent, Moonshine, OpenSpline, Epic Free Claimer" title="Quest log — recent work" width="100%"></picture>
 
-<picture><img src="assets/divider.gif" width="100%"></picture>
+<picture><img src="assets/divider-anim.gif" width="100%"></picture>
 
 <picture><img src="assets/workbench-header.png" alt="The Workbench" title="The Workbench" width="100%"></picture>
 
@@ -30,7 +30,7 @@
 
 <picture><img src="assets/deeds.gif" alt="Deeds recorded: level XI, XI years, 1.9K XP, XXVII relics, VI allies" title="Deeds recorded" width="100%"></picture>
 
-<picture><img src="assets/divider.gif" width="100%"></picture>
+<picture><img src="assets/divider-anim.gif" width="100%"></picture>
 
 <picture><img src="assets/valens-knight.png" alt="The Guild Hall — Valens.dev, AI and software development in Sarajevo since 2019" title="Valens.dev — the guild behind the knight" width="100%"></picture>
 
