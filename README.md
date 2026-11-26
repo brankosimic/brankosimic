@@ -82,7 +82,7 @@ Full-stack developer and founder at **[Valens](https://valens.dev)** in Sarajevo
   <img alt="Ten years of contributions" src="https://img.shields.io/badge/YEARS_IN_GUILD-11-aa78e8?style=for-the-badge&labelColor=0a0916" />
   <img alt="Contributions this year" src="https://img.shields.io/badge/XP_THIS_YEAR-1.8K-5ff2e0?style=for-the-badge&labelColor=0a0916" />
   <br/>
-  <img alt="Public relics" src="https://img.shields.io/github/repos/brankosimic?style=for-the-badge&label=PUBLIC_REPOS&labelColor=0a0916&color=78dc78" />
+  <img alt="Public repos" src="https://img.shields.io/badge/PUBLIC_REPOS-39-78dc78?style=for-the-badge&labelColor=0a0916" />
   <img alt="Allies" src="https://img.shields.io/github/followers/brankosimic?style=for-the-badge&label=ALLIES&labelColor=0a0916&color=e85c6a" />
   <img alt="Languages" src="https://img.shields.io/badge/LANGUAGES-12-3178c6?style=for-the-badge&labelColor=0a0916" />
 </div>
