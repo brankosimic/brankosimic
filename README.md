@@ -15,14 +15,16 @@
 <picture><img src="assets/workbench-header.png" alt="The Workbench" width="100%"></picture>
 
 <div align="center">
-  <picture><img src="assets/relic-shotivo.png" width="210" alt="Shotivo — native screenshot suite, private"></picture>&nbsp;&nbsp;
-  <picture><img src="assets/relic-platko.png" width="210" alt="Platko — automated payments, private"></picture>&nbsp;&nbsp;
+  <picture><img src="assets/relic-shotivo.png" width="210" alt="Shotivo — native screenshot suite, private"></picture>&nbsp;&nbsp;&nbsp;&nbsp;
+  <picture><img src="assets/relic-platko.png" width="210" alt="Platko — automated payments, private"></picture>&nbsp;&nbsp;&nbsp;&nbsp;
   <picture><img src="assets/relic-marketing-agent.png" width="210" alt="Marketing Agent — autonomous publishing, private"></picture>
 </div>
 
+<br>
+
 <div align="center">
-  <a href="https://github.com/brankosimic/moonshine"><img src="assets/relic-moonshine.png" width="210" alt="Moonshine — Rust streaming server"></a>&nbsp;&nbsp;
-  <a href="https://github.com/brankosimic/openspline"><img src="assets/relic-openspline.png" width="210" alt="OpenSpline — Python realtime avatars"></a>&nbsp;&nbsp;
+  <a href="https://github.com/brankosimic/moonshine"><img src="assets/relic-moonshine.png" width="210" alt="Moonshine — Rust streaming server"></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/brankosimic/openspline"><img src="assets/relic-openspline.png" width="210" alt="OpenSpline — Python realtime avatars"></a>&nbsp;&nbsp;&nbsp;&nbsp;
   <picture><img src="assets/relic-epic-free-claimer.png" width="210" alt="Epic Free Claimer — game automation, private"></picture>
 </div>
 
