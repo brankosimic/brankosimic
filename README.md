@@ -35,7 +35,8 @@
 <picture><img src="assets/valens-knight.png" alt="The Guild Hall — Valens.dev, AI and software development in Sarajevo since 2019" title="Valens.dev — the guild behind the knight" width="100%"></picture>
 
 <p align="center">
-  <a href="https://brankosimic.github.io/brankosimic/"><b>ENTER THE INTERACTIVE HALL</b></a>
+  <a href="https://brankosimic.github.io/brankosimic/"><b>ENTER THE INTERACTIVE HALL</b></a><br>
+  <sub>hover effects · live animations</sub>
 </p>
 
 <p align="center">
