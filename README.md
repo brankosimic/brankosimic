@@ -1,41 +1,34 @@
 <p align="center"><picture><img src="assets/hero-knight-simic.gif" alt="Branko Simić - Knight of the Full Stack" title="Branko Simić - Knight of the Full Stack" width="100%"></picture></p>
 
-<p align="center"><i>Knight of the Full Stack · forging products at Valens · keeping a self-hosted realm alive after dark.</i></p>
+<h1 align="center">The Gilded Griffin</h1>
 
-<picture><img src="assets/divider-anim.gif" width="100%"></picture>
+<p align="center"><b>Branko Simić</b> - Knight of the Full Stack<br>
+AI and software at <a href="https://valens.dev">Valens</a>, in Sarajevo since 2019.</p>
 
-<picture><img src="assets/character-knight-simic.png" alt="Character sheet: Branko Simić, Knight of the Full Stack, with health, magicka, fatigue, attributes and the Warrior birthsign" title="Character sheet - Branko Simić" width="100%"></picture>
+<p align="center"><i>A choose-your-path chronicle. No JavaScript, no engine - only markdown, a tavern, and the choices you make.</i></p>
 
-<picture><img src="assets/disciplines-knight-2.png" alt="Disciplines of the Knight: Blade, Block, Heavy Armor, Armorer, Athletics, Restoration" title="Disciplines of the Knight" width="100%"></picture>
+<p align="center"><img src="assets/divider-anim.gif" width="100%"></p>
 
-<picture><img src="assets/quest-log-3.png" alt="Quest log: Shotivo, Platko, Marketing Agent, Moonshine, OpenSpline, Epic Free Claimer" title="Quest log - recent work" width="100%"></picture>
+<p align="center"><sub>SCENE I · THE TAVERN</sub></p>
 
-<picture><img src="assets/divider-anim.gif" width="100%"></picture>
+> Rain hammers the shutters of **The Gilded Griffin**. Inside, the fire throws long shadows across a room that smells of oak, wet wool, and ozone. Somewhere below, a server hums in the cellar.
+>
+> You are looking for the Knight of the Full Stack. The innkeeper wipes a tankard and nods toward the room.
+>
+> "He is not here tonight," she says. "But his deeds are. Sit. Choose a table."
 
-<picture><img src="assets/workbench-header.png" alt="The Workbench" title="The Workbench" width="100%"></picture>
-
-<div align="center">
-  <picture><img src="assets/relic-shotivo.png" width="210" alt="Shotivo - native screenshot suite, private" title="Shotivo - native screenshot suite (private)"></picture>&nbsp;&nbsp;&nbsp;&nbsp;
-  <picture><img src="assets/relic-platko.png" width="210" alt="Platko - automated payments, private" title="Platko - automated payments (private)"></picture>&nbsp;&nbsp;&nbsp;&nbsp;
-  <picture><img src="assets/relic-marketing-agent.png" width="210" alt="Marketing Agent - autonomous publishing, private" title="Marketing Agent - autonomous publishing (private)"></picture>
-</div>
-
-<br>
+<h2 align="center">What brings you to the Griffin?</h2>
 
 <div align="center">
-  <picture><img src="assets/relic-chest-backup.png" width="210" alt="Chest Backup - Flask backup management system" title="Chest Backup - Flask backup management system"></picture>&nbsp;&nbsp;&nbsp;&nbsp;
-  <picture><img src="assets/relic-moonshine.png" width="210" alt="Moonshine - Rust streaming server" title="Moonshine - Rust streaming server"></picture>&nbsp;&nbsp;&nbsp;&nbsp;
-  <picture><img src="assets/relic-openspline.png" width="210" alt="OpenSpline - Python realtime avatars" title="OpenSpline - Python realtime avatars"></picture>
+
+<a href="https://github.com/brankosimic/brankosimic/blob/main/story/oracle.md"><img src="https://img.shields.io/badge/ASK-the%20hooded%20Oracle-4b2e83?style=for-the-badge&labelColor=0d0904" alt="Ask the hooded Oracle about the arcane arts"></a><br><br>
+<a href="https://github.com/brankosimic/brankosimic/blob/main/story/quests.md"><img src="https://img.shields.io/badge/READ-the%20quest%20board-6e1b1b?style=for-the-badge&labelColor=0d0904" alt="Read the quest board"></a><br><br>
+<a href="https://github.com/brankosimic/brankosimic/blob/main/story/forge.md"><img src="https://img.shields.io/badge/ENTER-the%20smithy-2f3b45?style=for-the-badge&labelColor=0d0904" alt="Enter the smithy and study the disciplines"></a><br><br>
+<a href="https://github.com/brankosimic/brankosimic/blob/main/story/guild.md"><img src="https://img.shields.io/badge/SPEAK-with%20the%20innkeeper-3f4a2a?style=for-the-badge&labelColor=0d0904" alt="Speak with the innkeeper about the Guild"></a><br><br>
+<a href="https://github.com/brankosimic/brankosimic/blob/main/story/knight.md"><img src="https://img.shields.io/badge/STUDY-the%20portrait-1f2933?style=for-the-badge&labelColor=0d0904" alt="Study the portrait above the hearth"></a>
+
 </div>
 
-<picture><img src="assets/deeds.gif" alt="Deeds recorded: level XI, XI years, 1.9K XP, XXVII relics, VI allies" title="Deeds recorded" width="100%"></picture>
+<p align="center"><sub>A cellar door stands ajar behind the bar. <a href="https://github.com/brankosimic/brankosimic/blob/main/story/cellar.md">Slip through it.</a> Or <a href="https://github.com/brankosimic/brankosimic/blob/main/story/road.md">ride on without a word</a>.</sub></p>
 
-<picture><img src="assets/divider-anim.gif" width="100%"></picture>
-
-<picture><img src="assets/valens-knight.png" alt="The Guild Hall - Valens.dev, AI and software development in Sarajevo since 2019" title="Valens.dev - the guild behind the knight" width="100%"></picture>
-
-<p align="center">
-  <a href="https://valens.dev"><b>VALENS.DEV</b></a> &nbsp;·&nbsp;
-  <a href="https://github.com/brankosimic">GITHUB</a> &nbsp;·&nbsp;
-  <a href="https://github.com/brankosimic?tab=repositories">REPOSITORIES</a>
-</p>
+<p align="center"><sub>Every choice is a link. Return here whenever you like; the tavern is patient. In a hurry? <a href="https://valens.dev">Valens.dev</a> · <a href="https://github.com/brankosimic?tab=repositories">Repositories</a></sub></p>
